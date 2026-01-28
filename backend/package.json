@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "uuid": "^13.0.0"
+  },
+  "name": "atividadereoferta",
+  "version": "1.0.0",
+  "main": "server.js",
+  "devDependencies": {
+    "@prisma/config": "^7.3.0",
+    "@prisma/internals": "^7.3.0",
+    "@types/node": "^25.0.10",
+    "prisma": "^6.19.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
